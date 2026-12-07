@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Delete customer</title>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner">
+    <span class="logo">C</span><a class="brand" href="index.html">Customer Manager</a>
+  </div></header>
+  <main class="container">
+    <section class="card confirm-card hidden" id="confirmBox">
+      <div class="warn-icon" aria-hidden="true">!</div>
+      <h1>Do you want to delete this customer?</h1>
+      <p>This will permanently remove the customer below. It cannot be undone.</p>
+      <dl class="details" id="details"></dl>
+      <div class="form-actions">
+        <a class="btn btn-ghost" href="index.html">Cancel</a>
+        <button class="btn btn-danger" id="deleteBtn">Yes, delete</button>
+      </div>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/delete.js"></script>
+</body>
+</html>

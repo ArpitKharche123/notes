@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Customer form</title>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner">
+    <span class="logo">C</span><a class="brand" href="index.html">Customer Manager</a>
+  </div></header>
+  <main class="container">
+    <section class="card form-card">
+      <h1 id="formTitle">Add new customer</h1>
+      <p id="formSub">Fill in the details to create a customer.</p>
+
+      <form id="customerForm" novalidate>
+        <div class="grid">
+          <div class="field full">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="e.g. Asha Patil" autocomplete="off">
+            <span class="error-msg" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="16" placeholder="16 or above">
+            <span class="error-msg" id="age-error"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit number">
+            <span class="error-msg" id="phone-error"></span>
+          </div>
+          <div class="field full">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com">
+            <span class="error-msg" id="email-error"></span>
+          </div>
+        </div>
+        <div class="form-actions">
+          <a class="btn btn-ghost" href="index.html">Cancel</a>
+          <button class="btn" type="submit" id="saveBtn">Add customer</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/customer-form.js"></script>
+</body>
+</html>
